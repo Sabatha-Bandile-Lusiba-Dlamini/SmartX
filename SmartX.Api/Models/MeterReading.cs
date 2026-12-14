@@ -16,6 +16,8 @@ namespace SmartX.Api.Models
 
         // Overload + so two meter readings can be summed directly:
         // var total = meter1 + meter2;
+
+        //operator - allows custom types (MeterReading) to behave like built in C# types (int, string etc.)
         public static MeterReading operator +(MeterReading a, MeterReading b)
         {
             return new MeterReading(
